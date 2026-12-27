@@ -1,0 +1,4 @@
+node/.bot-state.json
+node/.instruments-cache.json
+.env
+*.log
